@@ -1,0 +1,19 @@
+{
+  "foods": [
+    {
+      "id": 1,
+      "name": "Pizza",
+      "price": 150
+    },
+    {
+      "id": 2,
+      "name": "Burger",
+      "price": 100
+    },
+    {
+      "id": 3,
+      "name": "Biryani",
+      "price": 200
+    }
+  ]
+}
